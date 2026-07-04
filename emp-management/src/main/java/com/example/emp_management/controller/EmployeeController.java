@@ -37,9 +37,9 @@ public class EmployeeController {
         return employeeService.updateEmployee(id,employee);
     }
 
-//    @DeleteMapping("/{id}")
-//    public String deleteEmployeeById(@PathVariable Long id) {
-//        return employeeService.deleteEmployeeById(id);
-//    }
+    @DeleteMapping("/{id}")
+    public String deleteEmployeeById(@PathVariable Long id) {
+        return employeeService.deleteEmployeeById(id);
+    }
 
 }
