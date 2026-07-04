@@ -52,14 +52,14 @@ public class EmployeeService {
         return employeeRepository.save(existtEmployee);
     }
 
-//    public String deleteEmployeeById(Long id){
-//
-//        if(employeeRepository.findById(id).isPresent()) {
-//            employeeRepository.deleteById(id);
-//            return "Employee Deleted Successfully";
-//        }
-//        else {
-//            return "Employee Not Found!";
-//        }
-//    }
+    public String deleteEmployeeById(Long id){
+
+        if(employeeRepository.findById(id).isPresent()) {
+            employeeRepository.deleteById(id);
+            return "Employee Deleted Successfully";
+        }
+        else {
+            return "Employee Not Found!";
+        }
+    }
 }
